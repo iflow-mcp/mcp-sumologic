@@ -1,9 +1,12 @@
 {
-  "name": "mcp-sumologic",
+  "name": "@iflow-mcp/mcp-sumologic",
   "version": "1.0.0",
   "description": "MCP server for sumologic query",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "mcp-sumologic": "dist/index.js"
+  },
   "scripts": {
     "start": "NODE_PATH=./dist node -r tsconfig-paths/register dist/index.js",
     "dev": "nodemon --watch 'src/**/*.ts' --exec 'tsx' src/index.ts",
